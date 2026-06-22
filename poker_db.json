@@ -1,0 +1,22 @@
+{
+  "users": {
+    "user_436861": {
+      "id": "user_436861",
+      "username": "alriyan",
+      "isGuest": false,
+      "coins": 6511,
+      "loanAmount": 0,
+      "lastSpinTime": null,
+      "passwordHash": "12345678"
+    },
+    "user_320615": {
+      "id": "user_320615",
+      "username": "allu",
+      "isGuest": false,
+      "coins": 10821,
+      "loanAmount": 0,
+      "lastSpinTime": "2026-06-22T07:34:26.593Z",
+      "passwordHash": "12345678"
+    }
+  }
+}

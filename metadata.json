@@ -1,0 +1,6 @@
+{
+  "name": "Super Poker",
+  "description": "A multiplayer real-time Texas Hold 'em poker web application with a 12-hour spin wheel, dynamic coin lobby, and loan system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
