@@ -6,6 +6,7 @@ import LoanHub from './components/LoanHub';
 import Matchmaker from './components/Matchmaker';
 import GameTable from './components/GameTable';
 import { Coins, LogOut, Landmark, Gamepad2, CoinsIcon, AlertTriangle, Sparkles, LogIn } from 'lucide-react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 export default function App() {
   const [user, setUser] = useState<UserProfile | null>(null);
@@ -138,12 +139,15 @@ export default function App() {
   // 1. ACTIVE SHOW SEATED IN POKER GAME
   if (roomCode && roomState && socket && user) {
     return (
-      <GameTable
-        room={roomState}
-        userId={user.id}
-        socket={socket}
-        onExit={handleExitTable}
-      />
+      <>
+        <GameTable
+          room={roomState}
+          userId={user.id}
+          socket={socket}
+          onExit={handleExitTable}
+        />
+        <SpeedInsights />
+      </>
     );
   }
 
@@ -235,6 +239,7 @@ export default function App() {
           </div>
         )}
       </main>
+      <SpeedInsights />
     </div>
   );
 }
